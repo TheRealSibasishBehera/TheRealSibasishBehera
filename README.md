@@ -10,6 +10,7 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 
 #### Recent pull requests
 
+- [docs(services): update stopped-sandbox behavior (mintlify)](https://github.com/superradcompany/microsandbox/pull/2208) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (today)
 - [docs(services): update stopped-sandbox behavior](https://github.com/superradcompany/microsandbox/pull/2206) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (today)
 - [fix(sdk): report a rejected workdir as a typed error](https://github.com/superradcompany/microsandbox/pull/2109) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
 - [docs(cloud): note the Free plan&#39;s ephemeral one-hour sandboxes](https://github.com/superradcompany/microsandbox/pull/2100) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
@@ -23,11 +24,9 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 - [fix: pass clippy on Rust 1.100 and build the port test](https://github.com/superradcompany/microsandbox/pull/2074) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (2 weeks ago)
 - [feat(services): add Services to the SDKs and CLI](https://github.com/superradcompany/microsandbox/pull/2031) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 weeks ago)
 - [docs(network): say cloud returns JSON denials](https://github.com/superradcompany/microsandbox/pull/2010) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 weeks ago)
-- [docs(cloud): describe cloud resource metrics accurately](https://github.com/superradcompany/microsandbox/pull/1959) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 month ago)
 
 #### Recent stars
 
-- [mutagen-io/mutagen](https://github.com/mutagen-io/mutagen) - Fast file synchronization and network forwarding for remote development (1 month ago)
 - [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 easy, fast, programmable and local-first microVM runtime and library (1 month ago)
 - [lxc/incus](https://github.com/lxc/incus) - Powerful system container and virtual machine manager  (1 month ago)
 - [ndycode/codex-multi-auth](https://github.com/ndycode/codex-multi-auth) - Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recovery tools for @openai/codex (1 month ago)
@@ -42,6 +41,7 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 - [elitan/velo](https://github.com/elitan/velo) - Postgres with instant branching and scale-to-zero (2 months ago)
 - [paradigmxyz/centaur](https://github.com/paradigmxyz/centaur) - Centaur is frontier, agentic infrastructure that you own. Centaur is like Claude Tag, but open source and on steroids. (2 months ago)
 - [kmesh-net/kmesh](https://github.com/kmesh-net/kmesh) - High Performance ServiceMesh Data Plane Based on eBPF and Programmable Kernel (2 months ago)
+- [citusdata/citus](https://github.com/citusdata/citus) - Distributed PostgreSQL as an extension (3 months ago)
 
 #### Currently working on
 
