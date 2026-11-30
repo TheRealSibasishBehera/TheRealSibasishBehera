@@ -10,6 +10,7 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 
 #### Recent pull requests
 
+- [docs(services): update stopped-sandbox behavior](https://github.com/superradcompany/microsandbox/pull/2206) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (today)
 - [fix(sdk): report a rejected workdir as a typed error](https://github.com/superradcompany/microsandbox/pull/2109) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
 - [docs(cloud): note the Free plan&#39;s ephemeral one-hour sandboxes](https://github.com/superradcompany/microsandbox/pull/2100) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
 - [fix(sdk): use a cloud sandbox&#39;s own workdir, shell and command](https://github.com/superradcompany/microsandbox/pull/2098) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
@@ -19,11 +20,10 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 - [fix(cli): use the backend&#39;s stop budget for restart](https://github.com/superradcompany/microsandbox/pull/2094) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
 - [fix(sdk): decode every cloud sandbox status](https://github.com/superradcompany/microsandbox/pull/2090) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
 - [fix(agentd): keep bulk cleanup bursts from stopping the guest](https://github.com/superradcompany/microsandbox/pull/2085) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
-- [fix: pass clippy on Rust 1.100 and build the port test](https://github.com/superradcompany/microsandbox/pull/2074) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 week ago)
+- [fix: pass clippy on Rust 1.100 and build the port test](https://github.com/superradcompany/microsandbox/pull/2074) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (2 weeks ago)
 - [feat(services): add Services to the SDKs and CLI](https://github.com/superradcompany/microsandbox/pull/2031) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 weeks ago)
 - [docs(network): say cloud returns JSON denials](https://github.com/superradcompany/microsandbox/pull/2010) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 weeks ago)
 - [docs(cloud): describe cloud resource metrics accurately](https://github.com/superradcompany/microsandbox/pull/1959) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 month ago)
-- [docs(quickstart): select cloud explicitly and clean up](https://github.com/superradcompany/microsandbox/pull/1958) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 month ago)
 
 #### Recent stars
 
