@@ -10,6 +10,8 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 
 #### Recent pull requests
 
+- [feat(sdk): rename standard compute tier to performance](https://github.com/superradcompany/microsandbox/pull/2254) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (today)
+- [[DO NOT MERGE] feat(sdk): support snapshot groups on remote contexts](https://github.com/superradcompany/microsandbox/pull/2253) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (today)
 - [perf(fs): add inline ReadFile and WriteFile agent RPCs](https://github.com/superradcompany/microsandbox/pull/2241) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 day ago)
 - [fix(sdk): guard session config refresh by run id](https://github.com/superradcompany/microsandbox/pull/2217) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (2 days ago)
 - [docs(services): update stopped-sandbox behavior (mintlify)](https://github.com/superradcompany/microsandbox/pull/2208) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 days ago)
@@ -25,7 +27,6 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 - [fix(agentd): keep bulk cleanup bursts from stopping the guest](https://github.com/superradcompany/microsandbox/pull/2085) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (2 weeks ago)
 - [fix: pass clippy on Rust 1.100 and build the port test](https://github.com/superradcompany/microsandbox/pull/2074) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (2 weeks ago)
 - [feat(services): add Services to the SDKs and CLI](https://github.com/superradcompany/microsandbox/pull/2031) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 weeks ago)
-- [docs(network): say cloud returns JSON denials](https://github.com/superradcompany/microsandbox/pull/2010) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 month ago)
 
 #### Recent stars
 
