@@ -69,6 +69,9 @@ jobs:
             git commit --author="readme-scribe 🤖 <actions@github.com>" -m "Update generated README [skip ci]"
 
             git config --local --unset-all http.https://github.com/.extraheader || true
+            for key in $(git config --global --name-only --get-regexp '^url\..*\.insteadof$' || true); do
+              git config --global --unset-all "$key" || true
+            done
             askpass=$(mktemp)
             trap 'rm -f "$askpass"' EXIT
             chmod 700 "$askpass"
