@@ -1,0 +1,95 @@
+version: 2.1
+
+jobs:
+  update-readme:
+    docker:
+      # cimg/base:2026.11 pinned by digest
+      - image: cimg/base@sha256:4e57f523172e8f5bbf9cb57393b80c964ac0e6c75ee70ebd8c980d11bb503c01
+    resource_class: small
+    steps:
+      - checkout
+
+      - restore_cache:
+          keys:
+            - markscribe-v0.6.0-linux-x86_64
+
+      - run:
+          name: Install markscribe
+          command: |
+            set -euo pipefail
+            mkdir -p "$HOME/.local/bin"
+            if [ ! -x "$HOME/.local/bin/markscribe" ]; then
+              tmp=$(mktemp -d)
+              trap 'rm -rf "$tmp"' EXIT
+              curl -fsSL -o "$tmp/markscribe.tar.gz" \
+                https://github.com/muesli/markscribe/releases/download/v0.6.0/markscribe_0.6.0_linux_x86_64.tar.gz
+              echo "695ebc6ab3a64dc34c9de5cfed2676154c726ce0fb53cb3e6b758e4333015677  $tmp/markscribe.tar.gz" | sha256sum -c -
+              tar -xzf "$tmp/markscribe.tar.gz" -C "$tmp" markscribe
+              install -m 755 "$tmp/markscribe" "$HOME/.local/bin/markscribe"
+            fi
+
+      - save_cache:
+          key: markscribe-v0.6.0-linux-x86_64
+          paths:
+            - ~/.local/bin/markscribe
+
+      - run:
+          name: Generate README
+          command: |
+            set -euo pipefail
+            if [ -z "${PERSONAL_GITHUB_TOKEN:-}" ]; then
+              echo "PERSONAL_GITHUB_TOKEN is not set" >&2
+              exit 1
+            fi
+            env -u README_PUSH_TOKEN GITHUB_TOKEN="${PERSONAL_GITHUB_TOKEN}" \
+              "$HOME/.local/bin/markscribe" -write README.md templates/README.md.tpl
+
+      - store_artifacts:
+          path: README.md
+          destination: README.md
+
+      - run:
+          name: Commit and push updated README
+          command: |
+            set -euo pipefail
+            if git diff --quiet -- README.md; then
+              echo "README.md is unchanged; skipping commit."
+              exit 0
+            fi
+
+            PUSH_TOKEN="${README_PUSH_TOKEN:-${PERSONAL_GITHUB_TOKEN:-}}"
+            if [ -z "$PUSH_TOKEN" ]; then
+              echo "README_PUSH_TOKEN (or PERSONAL_GITHUB_TOKEN) is not set" >&2
+              exit 1
+            fi
+
+            git config user.name "readme-scribe 🤖"
+            git config user.email "actions@github.com"
+            git add README.md
+            git commit --author="readme-scribe 🤖 <actions@github.com>" -m "Update generated README [skip ci]"
+
+            git config --local --unset-all http.https://github.com/.extraheader || true
+            askpass=$(mktemp)
+            trap 'rm -f "$askpass"' EXIT
+            chmod 700 "$askpass"
+            cat > "$askpass" <<'EOF'
+            #!/bin/sh
+            case "$1" in
+              *Username*) printf '%s\n' "x-access-token" ;;
+              *Password*) printf '%s\n' "$PUSH_TOKEN" ;;
+            esac
+            EOF
+
+            export PUSH_TOKEN
+            GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$askpass" \
+              git -c credential.helper= push \
+              "https://github.com/TheRealSibasishBehera/TheRealSibasishBehera.git" \
+              HEAD:main
+
+workflows:
+  update-readme:
+    jobs:
+      - update-readme:
+          filters:
+            branches:
+              only: main
