@@ -72,13 +72,12 @@ jobs:
             askpass=$(mktemp)
             trap 'rm -f "$askpass"' EXIT
             chmod 700 "$askpass"
-            cat > "$askpass" <<'EOF'
-            #!/bin/sh
-            case "$1" in
-              *Username*) printf '%s\n' "x-access-token" ;;
-              *Password*) printf '%s\n' "$PUSH_TOKEN" ;;
-            esac
-            EOF
+            printf '%s\n' \
+              '#!/bin/sh' \
+              'case "$1" in' \
+              '  *Username*) printf "%s\n" "x-access-token" ;;' \
+              '  *Password*) printf "%s\n" "$PUSH_TOKEN" ;;' \
+              'esac' > "$askpass"
 
             export PUSH_TOKEN
             GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$askpass" \
