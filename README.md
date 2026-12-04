@@ -10,7 +10,7 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 
 #### Recent pull requests
 
-- [feat(sdk): rename standard compute tier to performance](https://github.com/superradcompany/microsandbox/pull/2254) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 day ago)
+- [[DO NOT MERGE] feat(sdk): rename standard compute tier to performance](https://github.com/superradcompany/microsandbox/pull/2254) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 day ago)
 - [[DO NOT MERGE] feat(sdk): support snapshot groups on remote contexts](https://github.com/superradcompany/microsandbox/pull/2253) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 day ago)
 - [perf(fs): add inline ReadFile and WriteFile agent RPCs](https://github.com/superradcompany/microsandbox/pull/2241) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (2 days ago)
 - [fix(sdk): guard session config refresh by run id](https://github.com/superradcompany/microsandbox/pull/2217) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 days ago)
@@ -30,6 +30,7 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 
 #### Recent stars
 
+- [supabase/etl](https://github.com/supabase/etl) - A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary. (today)
 - [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 easy, fast, programmable and local-first microVM runtime and library (1 month ago)
 - [lxc/incus](https://github.com/lxc/incus) - Powerful system container and virtual machine manager  (1 month ago)
 - [ndycode/codex-multi-auth](https://github.com/ndycode/codex-multi-auth) - Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recovery tools for @openai/codex (1 month ago)
@@ -44,7 +45,6 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 - [elitan/velo](https://github.com/elitan/velo) - Postgres with instant branching and scale-to-zero (2 months ago)
 - [paradigmxyz/centaur](https://github.com/paradigmxyz/centaur) - Centaur is frontier, agentic infrastructure that you own. Centaur is like Claude Tag, but open source and on steroids. (2 months ago)
 - [kmesh-net/kmesh](https://github.com/kmesh-net/kmesh) - High Performance ServiceMesh Data Plane Based on eBPF and Programmable Kernel (2 months ago)
-- [citusdata/citus](https://github.com/citusdata/citus) - Distributed PostgreSQL as an extension (3 months ago)
 
 #### Currently working on
 
