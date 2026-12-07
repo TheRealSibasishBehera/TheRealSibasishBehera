@@ -4,6 +4,7 @@ Hi, I'm Sibasish. Software engineer working on distributed systems, virtualizati
 
 ## Recent pull requests
 
+- [fix(microsandbox): support performance compute tier alongside standard alias](https://github.com/opencoredev/sandbox-sdk/pull/127) on [opencoredev/sandbox-sdk](https://github.com/opencoredev/sandbox-sdk) (today)
 - [perf(sdk): use direct by-name cloud volume routes](https://github.com/superradcompany/microsandbox/pull/2279) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (today)
 - [feat(sdk): rename standard compute tier to performance](https://github.com/superradcompany/microsandbox/pull/2254) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (4 days ago)
 - [[DO NOT MERGE] feat(sdk): support snapshot groups on remote contexts](https://github.com/superradcompany/microsandbox/pull/2253) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (4 days ago)
@@ -21,10 +22,10 @@ Hi, I'm Sibasish. Software engineer working on distributed systems, virtualizati
 - [fix(sdk): decode every cloud sandbox status](https://github.com/superradcompany/microsandbox/pull/2090) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (2 weeks ago)
 - [fix(agentd): keep bulk cleanup bursts from stopping the guest](https://github.com/superradcompany/microsandbox/pull/2085) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (2 weeks ago)
 - [fix: pass clippy on Rust 1.100 and build the port test](https://github.com/superradcompany/microsandbox/pull/2074) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 weeks ago)
-- [feat(services): add Services to the SDKs and CLI](https://github.com/superradcompany/microsandbox/pull/2031) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 month ago)
 
 ## Recent stars
 
+- [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor) - The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment. (today)
 - [cloudflare/workerd](https://github.com/cloudflare/workerd) - The JavaScript / Wasm runtime that powers Cloudflare Workers (3 days ago)
 - [supabase/etl](https://github.com/supabase/etl) - A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary. (3 days ago)
 - [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 easy, fast, programmable and local-first microVM runtime and library (1 month ago)
@@ -39,5 +40,4 @@ Hi, I'm Sibasish. Software engineer working on distributed systems, virtualizati
 - [0sec-labs/0security](https://github.com/0sec-labs/0security) - Open-source AI security agents that find and fix vulnerabilities in your code, agents and dependencies. CLI, web console and CI integrations. (2 months ago)
 - [hashicorp/consul](https://github.com/hashicorp/consul) - Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure. (2 months ago)
 - [elitan/velo](https://github.com/elitan/velo) - Postgres with instant branching and scale-to-zero (2 months ago)
-- [paradigmxyz/centaur](https://github.com/paradigmxyz/centaur) - Centaur is frontier, agentic infrastructure that you own. Centaur is like Claude Tag, but open source and on steroids. (3 months ago)
 
