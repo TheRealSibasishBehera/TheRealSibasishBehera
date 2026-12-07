@@ -1,14 +1,8 @@
-# About me
-Hi! Sibasish here <br><br> Software Engineer working around distributed systems, virtualization, and cloud-native <br><br>
+Hi, I'm Sibasish. Software engineer working on distributed systems, virtualization, and cloud-native infrastructure.
 
-## Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sibasish-behera-b33532224)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
-# Tech stack
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
-
-
-#### Recent pull requests
+## Recent pull requests
 
 - [perf(sdk): use direct by-name cloud volume routes](https://github.com/superradcompany/microsandbox/pull/2279) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (today)
 - [feat(sdk): rename standard compute tier to performance](https://github.com/superradcompany/microsandbox/pull/2254) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (4 days ago)
@@ -29,7 +23,7 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 - [fix: pass clippy on Rust 1.100 and build the port test](https://github.com/superradcompany/microsandbox/pull/2074) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (3 weeks ago)
 - [feat(services): add Services to the SDKs and CLI](https://github.com/superradcompany/microsandbox/pull/2031) on [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) (1 month ago)
 
-#### Recent stars
+## Recent stars
 
 - [cloudflare/workerd](https://github.com/cloudflare/workerd) - The JavaScript / Wasm runtime that powers Cloudflare Workers (3 days ago)
 - [supabase/etl](https://github.com/supabase/etl) - A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary. (3 days ago)
@@ -46,12 +40,4 @@ Hi! Sibasish here <br><br> Software Engineer working around distributed systems,
 - [hashicorp/consul](https://github.com/hashicorp/consul) - Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure. (2 months ago)
 - [elitan/velo](https://github.com/elitan/velo) - Postgres with instant branching and scale-to-zero (2 months ago)
 - [paradigmxyz/centaur](https://github.com/paradigmxyz/centaur) - Centaur is frontier, agentic infrastructure that you own. Centaur is like Claude Tag, but open source and on steroids. (3 months ago)
-
-#### Currently working on
-
-- [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 easy, fast, programmable and local-first microVM runtime and library (3 days ago)
-- [TheRealSibasishBehera/msb-operator](https://github.com/TheRealSibasishBehera/msb-operator) - Kubernetes operator for microsandbox microVM sandboxes (5 months ago)
-- [iris-xyz/go-corrosion](https://github.com/iris-xyz/go-corrosion) - Go client for Corrosion (distributed SQLite via CRDTs) (6 months ago)
-- [TheRealSibasishBehera/s3-compaction-bench](https://github.com/TheRealSibasishBehera/s3-compaction-bench) - S3 CopyObject throughput benchmark for many-small-object workloads (64 KiB content-addressed). Measures the wall between client-side SigV4&#43;TLS saturation and per-prefix S3 throttling. (6 months ago)
-- [iris-xyz/iris-vm-assets](https://github.com/iris-xyz/iris-vm-assets) - Firecracker kernel &#43; pit-init binaries for iris node bootstrap (6 months ago)
 
